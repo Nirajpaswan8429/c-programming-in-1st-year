@@ -1,0 +1,29 @@
+//write a program to enter 5 elements in a array and find the largest element//
+
+#include <stdio.h>
+void main()
+{
+    int a[10] , i , max;
+    printf("enter the elemnets of the array:\n");
+    for(i=0 ; i<10 ;i++)
+    {
+        scanf("%d" ,&a[i]);
+       
+        
+    }
+
+    max=a[0];
+
+    for(i=0 ; i<10 ;i++)
+    {
+      if(a[i]>max)
+      {
+        max=a[i];
+      }
+    }
+    printf("largest element=%d" , max);
+            
+    
+    
+    
+}
